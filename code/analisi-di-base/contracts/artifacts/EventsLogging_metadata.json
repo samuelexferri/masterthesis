@@ -95,11 +95,11 @@
 	},
 	"sources": {
 		"localhost/contracts/EventsLogging.sol": {
-			"keccak256": "0x6f4276105d029a802539252165330a0e466e11faeb1c322ca42a0c2c8ac4f692",
+			"keccak256": "0x037f4975e1af39695817e05be3ec5a2dee45c8bc7945843719f965e177a98042",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://c40a771206fda84876f9db3f34fe94763bf89774d98c0c47e7f08cfc9771ff19",
-				"dweb:/ipfs/Qmc9grtdqspbh8kJTuV7FavHxma1wBCwrWiN1s8DfRuJHd"
+				"bzz-raw://e9c488153f00669173c066612fc8bdb6301d3ed1ecd676ea4fe3396c9b088a15",
+				"dweb:/ipfs/QmYnJVbiAMtqLK1FwFic9JtRk2TWeQhzoBXKwXc5qpiEvC"
 			]
 		}
 	},
