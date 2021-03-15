@@ -6,26 +6,59 @@
 	"output": {
 		"abi": [
 			{
-				"inputs": [],
-				"name": "useByte",
-				"outputs": [
+				"inputs": [
 					{
-						"internalType": "bytes32",
-						"name": "a",
-						"type": "bytes32"
+						"internalType": "uint256",
+						"name": "X1",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "X2",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "X3",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "X4",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "X5",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "X6",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "X7",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "X8",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "X9",
+						"type": "uint256"
 					}
 				],
-				"stateMutability": "pure",
-				"type": "function"
-			},
-			{
-				"inputs": [],
-				"name": "useString",
+				"name": "functionStack",
 				"outputs": [
 					{
-						"internalType": "string",
-						"name": "a",
-						"type": "string"
+						"internalType": "uint256",
+						"name": "result",
+						"type": "uint256"
 					}
 				],
 				"stateMutability": "pure",
@@ -45,7 +78,7 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			"localhost/contracts/Strings.sol": "S"
+			"localhost/contracts/ShortCircuit.sol": "S"
 		},
 		"evmVersion": "istanbul",
 		"libraries": {},
@@ -59,12 +92,12 @@
 		"remappings": []
 	},
 	"sources": {
-		"localhost/contracts/Strings.sol": {
-			"keccak256": "0x8587061cae5cefe890c50ff96e0d50ab5197bc492ac6619e4c5f802ad092bac5",
+		"localhost/contracts/ShortCircuit.sol": {
+			"keccak256": "0x3bab8ec2db71b81eaa2cfe3c703fad753aae4f5c6652acf66b41dab1dc3963fe",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://256f989b1c258a967ed640c7fa0ac3665d6dfe60933bc8ca74d1951240f997f0",
-				"dweb:/ipfs/QmcJo44FVTZzNi6fZczSrMn36UgmAYmx61FF4zWR9KnonQ"
+				"bzz-raw://90340fe3c6e43bf6f862ccfd486761689c0b9f097ec7c42fb6cf847d66f68866",
+				"dweb:/ipfs/QmSSjWea8KqBBcPvoCbHVVioNF9nBFVJ5xhUzrdx152Xuv"
 			]
 		}
 	},
