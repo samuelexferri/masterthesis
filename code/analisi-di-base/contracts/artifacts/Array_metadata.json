@@ -45,7 +45,7 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			"localhost/contracts/Array.sol": "Array"
+			"localhost/Array.sol": "Array"
 		},
 		"evmVersion": "istanbul",
 		"libraries": {},
@@ -59,7 +59,7 @@
 		"remappings": []
 	},
 	"sources": {
-		"localhost/contracts/Array.sol": {
+		"localhost/Array.sol": {
 			"keccak256": "0x1a727639c62c87c5a00ca8779b3189669b9d80d5a8b76b60d81df34be32bae84",
 			"license": "MIT",
 			"urls": [
