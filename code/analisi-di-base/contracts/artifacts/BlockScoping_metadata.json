@@ -1,6 +1,6 @@
 {
 	"compiler": {
-		"version": "0.7.4+commit.3f05b770"
+		"version": "0.8.2+commit.661d1103"
 	},
 	"language": "Solidity",
 	"output": {
@@ -78,7 +78,7 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			"localhost/contracts/BlockScoping.sol": "BlockScoping"
+			"BlockScoping.sol": "BlockScoping"
 		},
 		"evmVersion": "istanbul",
 		"libraries": {},
@@ -86,13 +86,13 @@
 			"bytecodeHash": "ipfs"
 		},
 		"optimizer": {
-			"enabled": false,
+			"enabled": true,
 			"runs": 200
 		},
 		"remappings": []
 	},
 	"sources": {
-		"localhost/contracts/BlockScoping.sol": {
+		"BlockScoping.sol": {
 			"keccak256": "0xdb1419ebd3ac8980589ed7ddcf142830f462110ce2a3b775d77e6d0fbd02c00e",
 			"license": "MIT",
 			"urls": [
