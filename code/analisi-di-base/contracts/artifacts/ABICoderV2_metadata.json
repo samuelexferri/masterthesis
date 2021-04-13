@@ -1,0 +1,72 @@
+{
+	"compiler": {
+		"version": "0.8.1+commit.df193b15"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "get",
+				"outputs": [
+					{
+						"internalType": "bytes[]",
+						"name": "",
+						"type": "bytes[]"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "bytes",
+						"name": "value",
+						"type": "bytes"
+					}
+				],
+				"name": "push",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"ABICoderV2.sol": "ABICoderV2"
+		},
+		"evmVersion": "istanbul",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"ABICoderV2.sol": {
+			"keccak256": "0x6d8f56303bfab844574f5ba689668a5d8c2f98c87d123c949a767a0eb41d71a9",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://df6f9fb7bb6f48460d65c00300f775af2bc46c8c7ac6dceadd954179ab590f47",
+				"dweb:/ipfs/QmS7TWtVHT72HBCdQ2oR75UaJkpzu3AdRswhzWVjtD5JPi"
+			]
+		}
+	},
+	"version": 1
+}
