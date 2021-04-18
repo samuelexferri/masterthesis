@@ -91,7 +91,7 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			"Arrays.sol": "Arrays"
+			"Arrays_1.sol": "Arrays"
 		},
 		"evmVersion": "istanbul",
 		"libraries": {},
@@ -105,7 +105,7 @@
 		"remappings": []
 	},
 	"sources": {
-		"Arrays.sol": {
+		"Arrays_1.sol": {
 			"keccak256": "0xdbb1d9804b2d4f2f63e2230338058a366f78ba5bf0f56b796d9a2762a35e230b",
 			"license": "MIT",
 			"urls": [
