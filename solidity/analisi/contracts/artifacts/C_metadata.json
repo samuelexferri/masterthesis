@@ -1,30 +1,38 @@
 {
 	"compiler": {
-		"version": "0.4.26+commit.4563c3fc"
+		"version": "0.8.2+commit.661d1103"
 	},
 	"language": "Solidity",
 	"output": {
 		"abi": [
 			{
 				"inputs": [],
-				"payable": false,
+				"name": "mapStruct",
+				"outputs": [],
 				"stateMutability": "nonpayable",
-				"type": "constructor"
+				"type": "function"
 			}
 		],
 		"devdoc": {
-			"methods": {}
+			"kind": "dev",
+			"methods": {},
+			"version": 1
 		},
 		"userdoc": {
-			"methods": {}
+			"kind": "user",
+			"methods": {},
+			"version": 1
 		}
 	},
 	"settings": {
 		"compilationTarget": {
-			"ZTEST.sol": "C"
+			"Mappings.sol": "C"
 		},
-		"evmVersion": "byzantium",
+		"evmVersion": "istanbul",
 		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
 		"optimizer": {
 			"enabled": true,
 			"runs": 200
@@ -32,10 +40,12 @@
 		"remappings": []
 	},
 	"sources": {
-		"ZTEST.sol": {
-			"keccak256": "0xc358982bc0dd8d1e29c76ecd2d034bb3c995fd4afa22635073e64dafb37ae3de",
+		"Mappings.sol": {
+			"keccak256": "0x3069dfe4dad51a183e84dfc3fa5c4c334ab0e476b2251cb94cc9c601d00d4e03",
+			"license": "MIT",
 			"urls": [
-				"bzzr://9f6981494b9006cd217ef3b3a0d8e1642c0ec2c5bc009dbd689013c04181991b"
+				"bzz-raw://ddacc15e5a5616feca14131c3c78017e71a25073c96c38f2f4747fbe76eed784",
+				"dweb:/ipfs/QmQWHjPajUx68fpNpuDw7dUsUkzEAKScnUwrkoJW7zdFfp"
 			]
 		}
 	},
