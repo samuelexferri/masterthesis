@@ -10,17 +10,13 @@ import {
   useBlockNumber,
 } from '@usedapp/core'
 import { Container, ContentBlock, ContentRow, MainContent, Section, SectionRow } from '../components/base/base'
-//import { Button } from '../components/base/Button'
-import { Label } from '../typography/Label'
-import { TextInline } from '../typography/Text'
-import { Title } from '../typography/Title'
-//import Alert from 'react-native'
 
 import { Anchor, Avatar, Badge, Box, Button, Card, Divider, Heading, Text } from '@dracula/dracula-ui'
 
 import { ethers } from 'ethers'
 
 import NOTARIZETH_ABI from '../abi/NotarizETH.json'
+import styled from 'styled-components'
 
 // TODO Metterle in un file
 const NETWORK_ALLOWED_ID = 3
@@ -35,15 +31,6 @@ export function Home() {
   const userBalance = useEtherBalance(account)
   const blockNumber = useBlockNumber()
   const { timestamp, difficulty } = useBlockMeta()
-
-  /*
-  if (typeof library !== 'undefined' && chainId == NETWORK_ALLOWED_ID) {
-    var contractEther = new ethers.Contract( NOTARIZETH_ADDRESS , NOTARIZETH_ABI_INTERFACE , library )
-    var result =  contractEther.verifyFile('0x0000000000000000000000000000000000000000000000000000000000000000').then(
-      function(value) { console.log("ETHERS",value)},
-    );
-  }
-  */
 
   // Right/Wrong Network Alert
   let networkDisplay = (
@@ -109,14 +96,14 @@ export function Home() {
                 hoverColor="yellowPink"
                 mb="sm"
               >
-                {NOTARIZETH_ADDRESS}
+                <MyBreakText>{NOTARIZETH_ADDRESS}</MyBreakText>
               </Anchor>
             </ContentRow>
           </Card>
 
           <Box p="sm"></Box>
 
-          <Card color="pinkPurple" p="sm" glowColor="purple">
+          <Card color="pinkPurple" p="sm">
             <ContentRow>
               <Text color="black">Chain ID:</Text> <Text>{chainId}</Text>
             </ContentRow>
@@ -139,3 +126,21 @@ export function Home() {
     </MainContent>
   )
 }
+
+const MyBreakText = styled.text`
+  /* These are technically the same, but use both */
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+
+  -ms-word-break: break-all;
+  /* This is the dangerous one in WebKit, as it breaks things wherever */
+  word-break: break-all;
+  /* Instead use this non-standard one: */
+  word-break: break-word;
+
+  /* Adds a hyphen where the word breaks, if supported (No Blink) */
+  -ms-hyphens: auto;
+  -moz-hyphens: auto;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+`
