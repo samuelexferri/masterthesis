@@ -1,7 +1,7 @@
 # Solidity Smart Contracts
 
 <p align="center">
-<img src="https://github.com/samuelexferri/masterthesis/blob/master/images/solidity.png" width="100">
+<img src="https://github.com/samuelexferri/masterthesis/blob/main/images/solidity.png" width="100">
 </p>
 
 **Solidity Smart Contracts** - Smart Contracts used in the thesis (Analysis, Analysis Truffle, NotarizETH)

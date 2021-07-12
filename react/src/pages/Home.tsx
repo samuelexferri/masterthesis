@@ -135,7 +135,7 @@ export function Home() {
               </Anchor>{' '}
               and the{' '}
               <Anchor
-                href={'https://github.com/samuelexferri/masterthesis/tree/master/doc'}
+                href={'https://github.com/samuelexferri/masterthesis/tree/main/doc'}
                 target="_blank"
                 color="cyanGreen"
                 hoverColor="yellowPink"

@@ -1,7 +1,7 @@
 # Master's thesis in Computer Science and Engineering
 
 <p align="center">
-<img src="https://github.com/samuelexferri/masterthesis/blob/master/images/unibg.jpg" width="200">
+<img src="https://github.com/samuelexferri/masterthesis/blob/main/images/unibg.jpg" width="200">
 </p>
 
 **Master's thesis** - Computer Science and Engineering

@@ -3,7 +3,7 @@ name: Deploy React App to AWS S3
 on:
   push:
     branches:
-    - master
+    - main
 
 jobs:
   deploy:

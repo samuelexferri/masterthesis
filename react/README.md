@@ -1,7 +1,7 @@
 # NotarizETH React DApp
 
 <p align="center">
-<img src="https://github.com/samuelexferri/masterthesis/blob/master/images/notarizeth.png" width="200">
+<img src="https://github.com/samuelexferri/masterthesis/blob/main/images/notarizeth.png" width="200">
 </p>
 
 **NotarizETH** - A [React](https://reactjs.org/) Distributed App connected with the Ethereum Ropsten Network through Web3 Providers ([Infura](https://infura.io/), [MetaMask](https://metamask.io/))
