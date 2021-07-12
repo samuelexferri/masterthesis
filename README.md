@@ -8,8 +8,8 @@
 
 **Smart Contracts** - Evaluation of costs associated with running and storing Ethereum Smart Contracts using Solidity. Development of the DApp NotarizETH.
 
-![alt text](https://img.shields.io/badge/Language-Italian-infomrmational?style=for-the-badge)
-![alt text](https://img.shields.io/badge/Language-English-infomrmational?style=for-the-badge)
+![alt text](https://img.shields.io/badge/Language-Italian-informational?style=for-the-badge)
+![alt text](https://img.shields.io/badge/Language-English-informational?style=for-the-badge)
 
 ## Work
 
